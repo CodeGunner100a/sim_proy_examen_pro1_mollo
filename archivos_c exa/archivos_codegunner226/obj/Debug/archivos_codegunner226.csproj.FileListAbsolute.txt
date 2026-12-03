@@ -1,0 +1,63 @@
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c prueba\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\PracRes\code\archivos\oficial\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_codegunner226 - c SIM\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\obj\Debug\archivos_codegunner226.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\bin\Debug\archivos_codegunner226.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\examen simulacro\archivos_c exa\archivos_codegunner226\bin\Debug\archivos_codegunner226.pdb
