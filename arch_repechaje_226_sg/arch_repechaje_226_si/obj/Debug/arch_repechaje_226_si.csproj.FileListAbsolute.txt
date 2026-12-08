@@ -1,0 +1,18 @@
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\bin\Debug\arch_repechaje_226_si.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\bin\Debug\arch_repechaje_226_si.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\bin\Debug\arch_repechaje_226_si.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\01 si - repe\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\bin\Debug\arch_repechaje_226_si.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\bin\Debug\arch_repechaje_226_si.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\bin\Debug\arch_repechaje_226_si.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\2_2026\Simulacro\EXAMEN ARCHIVOS\03 sg\arch_repechaje_226_si\arch_repechaje_226_si\obj\Debug\arch_repechaje_226_si.pdb
